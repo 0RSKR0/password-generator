@@ -6,6 +6,7 @@ A simple offline command-line password generator written in Python.
 
 ## Features
 - Generate random passwords.
+- Generate multiple passwords in a single execution.
 - Configure password length.
 - Cryptographically secure random selection using Python's `secrets` module.
 
@@ -24,16 +25,14 @@ cd password-generator
 
 **Windows:**
 ```powershell
-python password_generator.py
-python password_generator.py --length 20
-python password_generator.py --help
+python password-generator.py
+python password-generator.py --length 20 --count 5
 ```
 
 **Linux / macOS:**
 ```bash
-python3 password_generator.py
-python3 password_generator.py --length 20
-python3 password_generator.py --help
+python3 password-generator.py
+python3 password-generator.py --length 20 --count 5
 ```
 
 ## License
